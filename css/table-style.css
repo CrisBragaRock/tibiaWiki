@@ -1,0 +1,54 @@
+.outfits-table {
+    width: 80%;
+    margin: 12px auto;
+    text-align: center;
+}
+
+.outfits-table th {
+    text-align: center;
+    color: rgb(44, 218, 194);
+}
+
+.male {
+    background-color: rgb(0, 61, 61);
+}
+
+.female {
+    background-color: rgb(61, 0, 41);
+}
+
+.outfits-table,th, td {
+    border-collapse: collapse;
+}
+
+.outfits-table th, .outfits-table td{
+    padding: 8px;
+    border: 1px solid rgb(26, 26, 26);
+}
+
+.name-td {
+    width: 100px;
+    text-align: center;
+}
+
+.familiar-table {
+    background-color: rgb(209, 207, 203);
+    color: black;
+    text-align: center;
+    border-radius: 12px;
+    width: 70%;
+    margin: 20px auto;
+}
+
+.familiar-table,th, td {
+    border-collapse: collapse;
+    padding: 9px;
+}
+
+.familiar-table tbody tr {
+    border-bottom: 1px solid black;
+}
+
+#no-border {
+    border-bottom: none;
+}

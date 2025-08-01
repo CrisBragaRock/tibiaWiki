@@ -1,0 +1,52 @@
+main div {
+    padding: 8px;
+}
+
+.class-concept p {
+    text-indent: 1em;
+    margin-block: 8px;
+}
+
+.vantagens {
+    margin-top: 30px;
+    background-color: rgb(47, 88, 47);
+    padding: 25px;
+    border-radius: 40px;
+    box-shadow: 0px 0px 22px 0px rgba(255, 255, 255, 0.534);
+    color: white;
+}
+
+.hints>div>ul {
+    list-style-type: none;
+}
+
+.desvantagens {
+    margin-top: 30px;
+    background-color: rgb(88, 47, 47);
+    padding: 25px;
+    border-radius: 40px;
+    box-shadow: 0px 0px 22px 0px rgba(255, 255, 255, 0.534);
+    color: white;
+}
+
+.hint-desc {
+    margin-block: 12px;
+    padding: 16px;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 9px;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 35px;
+}
+
+.a {
+    background-color: rgb(204, 204, 204);
+    color: black;
+}
+
+.b {
+    background-color: rgb(59, 59, 59);
+}
+
+.b strong {
+    color: white;
+}
